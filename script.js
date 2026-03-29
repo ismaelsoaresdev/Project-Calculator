@@ -10,3 +10,5 @@ console.log(multiplyFunction(2,2))
 function divideFunction(a,b){return a/b}
 console.log(divideFunction(2,2))
 
+function operate(operator,a,b)               {
+if (operator === "+"){return addFunction(a,b)}}
